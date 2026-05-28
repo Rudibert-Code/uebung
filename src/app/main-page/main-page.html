@@ -1,0 +1,14 @@
+<p>main-page works!</p>
+
+@for (post of posts; track $index) {
+    <div class="post">
+        <h2>{{post.name}}</h2>
+        <img src="{{post.img}}" alt="">
+        <p>{{post.likes}}</p>
+        @if (post.isLiked){
+            <img (click)="liked(post)" class="size" src="/assets/heart-red.png" alt="">
+        } @else{
+            <img (click)="liked(post)" class="size" src="/assets/heart-black.png" alt="">
+        }
+    </div>
+}

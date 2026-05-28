@@ -1,0 +1,20 @@
+img{
+    width: 250px;
+    height: 300px;
+}
+.icon{
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    background-image: url(/assets/heart-black.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    &:hover{
+        background-image: url(/assets/heart-red.png);
+    }
+}
+.size{
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+}
